@@ -1,0 +1,1 @@
+Takes a JUnit XML capture summary by file path arg, extracts pcap test counters as key=value pairs, and persists the report via an atomic temp file swap.
